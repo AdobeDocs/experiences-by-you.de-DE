@@ -5,7 +5,7 @@ feature-set: Analytics
 feature: Segmentation
 role: User
 level: Experienced
-last-substantial-update: 2023-07-21T00:00:00Z
+last-substantial-update: 2023-07-21
 jira: KT-13476
 thumbnail: KT-13476.jpeg
 exl-id: 369c526d-8664-4771-81b6-24c9f50bc37e
@@ -13,9 +13,7 @@ source-git-commit: 058d26bd99ab060df3633fb32f1232f534881ca4
 workflow-type: tm+mt
 source-wordcount: '1998'
 ht-degree: 0%
-
 ---
-
 # Erstellen von Journey-Segmenten für Kunden - Teil 2
 
 In Teil 2 erfahren Sie, wie Sie Zielgruppensegmente für Kauf und Kundenbindung erstellen, um das Kaufen von Journey und die Personalisierung von Inhalten durch Kunden zu verstehen. Mithilfe von Signalen wie „Jetzt buchen“-Klicks oder Logins identifizieren wir die Kauf- und Aufbewahrungsabsicht für eine effektive Analyse und zielgerichtetes Marketing.
@@ -60,7 +58,7 @@ Wir können es uns wie einen Lebensmittelladen vorstellen. Wenn jemand ein Produ
 
 Ich schlage vor, besuchte Seiten oder andere explizite Kaufabsichtssignale zu verwenden und andere, weniger direkte Signale zu vermeiden, um die Kaufabsicht zu identifizieren. Beispielsweise würde ich nicht die Anzahl der Sitzungen oder die Anzahl der Seiten in einer Sitzung oder Ähnliches verwenden. Diese indirekten Signale deuten auf eine Berücksichtigung, nicht auf eine Kaufabsicht hin. Denken Sie daran, dass dieses Segment dazu dient, die Absicht des Besuchers für den Besuch abzuleiten, nicht seine Neigung.
 
-### Verwenden [!DNL Analytics] Workspace zur Identifizierung von Kaufabsichtssignalen
+### Verwenden von [!DNL Analytics] Workspace zum Ermitteln von Kaufabsichtssignalen
 
 Der Fallout -Bericht ist sehr nützlich, um ein gutes Signal zu identifizieren, das auf eine Kaufabsicht hinweist. Suchen Sie nach einem Ort, der logisch Absicht anzeigt. Sie können bestätigen, dass der Schritt eine Absicht anzeigt, wenn Sie einen bemerkenswerten Fallout sehen, der zu diesem Schritt führt, oft gefolgt von einem kleineren Fallout für den Schritt unmittelbar danach.
 
@@ -102,13 +100,13 @@ Im Kreuzfahrtgeschäft kommen viele Gäste auf unsere Website, um eine Buchung z
 
 Einzelhandelskunden können möglicherweise Rücksendungen vornehmen oder ihr Treueprogramm verwalten. Abonnentinnen und Abonnenten von Medien oder Technologie verwenden das Produkt möglicherweise. Wenn sich Ihr Gast auf Ihrer Website befindet, um seine Beziehung zu Ihnen zu verwalten, ist dies ein Kundenbesuch, und wir sollten uns diese Signale ansehen. Und wenn Sie ein Online-Produkt bereitstellen, wie etwa Media, Tech, Online Banking oder andere, gibt es wahrscheinlich viele andere Arten von Besuchsabsichtssegmenten, die wir in dieser Serie nicht besprechen werden.
 
-Wie beim Segment „Kaufabsicht“ suchen wir nach sehr expliziten Anzeichen für eine Absicht. Für mich gibt es einen ganzen Bereich der Website, der sich mit der Verwaltung einer Kreuzfahrt beschäftigt, damit diese Seiten leicht zu erkennen sind. Dies könnte für andere Unternehmen komplexer sein. Achten Sie auf Signale wie Anmeldungen, Kontoverwaltung, Besuche auf Support-Seiten und Ähnliches.
+Wie beim Segment „Kaufabsicht“ suchen wir nach sehr expliziten Anzeichen für eine Absicht. Für mich haben wir einen ganzen Bereich der Website, der sich mit der Verwaltung einer Kreuzfahrt beschäftigt, damit es einfach ist, diese Seiten zu erkennen. Dies könnte für andere Unternehmen komplexer sein. Achten Sie auf Signale wie Anmeldungen, Kontoverwaltung, Besuche auf Support-Seiten und Ähnliches.
 
 Ich sollte beachten, dass „Bindung“ ein etwas seltsamer Name für diesen Besuchswunsch ist, da der Besucher nicht auf unserer Website ist, „sodass ich als Kunde beibehalten werden kann“. Die Bindung ist unsere Absicht für diesen Besuch. Denken Sie nur daran, gegenüber unseren Kunden empathisch zu sein und einen Customer-First-Fokus zu bewahren!
 
-### Verwenden [!DNL Analytics] Workspace zur Identifizierung von Aufbewahrungsabsichtssignalen
+### Verwenden von [!DNL Analytics] Workspace zum Identifizieren von Aufbewahrungsabsichtssignalen
 
-Auch hier hilft uns [!DNL Analytics] Workspace bei der Ermittlung der Aufbewahrungsabsicht. Sie können die Seiten, den Site-Bereich oder benutzerdefinierte Segmentdimensionen verwenden, um Ihre Seiten zu kategorisieren. Suchen Sie nach Seiten mit niedrigen Kaufkonversionsraten. In unserem Fall stellen wir fest, dass die Seiten für Online-Check-In und Shore-Exkursion (Shorex) relativ niedrigere Konversionsraten aufweisen als andere Seiten, die logischer mit Shopping und Einkauf verbunden sind.
+Auch hier hilft uns [!DNL Analytics] Workspace bei der Identifizierung der Aufbewahrungsabsicht. Sie können die Seiten, den Site-Bereich oder benutzerdefinierte Segmentdimensionen verwenden, um Ihre Seiten zu kategorisieren. Suchen Sie nach Seiten mit niedrigen Kaufkonversionsraten. In unserem Fall stellen wir fest, dass die Seiten für Online-Check-In und Shore-Exkursion (Shorex) relativ niedrigere Konversionsraten aufweisen als andere Seiten, die logischer mit Shopping und Einkauf verbunden sind.
 
 ![Bild 6](assets/Image-6.png)
 
@@ -146,4 +144,4 @@ Dieses Dokument wurde verfasst von:
 
 **Aaron Fossum**, Director, Digital [!DNL Analytics]
 
-[!DNL Adobe Analytics] Champion
+[!DNL Adobe Analytics]-Champion
