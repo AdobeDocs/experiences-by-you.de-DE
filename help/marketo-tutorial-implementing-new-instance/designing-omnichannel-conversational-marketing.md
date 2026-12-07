@@ -33,7 +33,7 @@ In diesem Tutorial werden der Denkprozess und die wichtigsten Anwendungsfälle b
 
 Besucher können Ihre Website aus einem bestimmten Grund durchsuchen. Möglicherweise suchen sie nach Inhalten zu Ihren Produkten oder Services oder suchen Kontaktinformationen, um mit Ihren Vertriebsmitarbeitern zu sprechen. Es könnten auch Ihre Kunden sein, die nach zusätzlichen Produktinformationen suchen. Der Chat ermöglicht es den Besuchern Ihrer Website, sich selbst zu bedienen und sich selbst zu qualifizieren, wenn sie bereit sind, mit Ihrem Verkaufsteam zu sprechen.
 
-Als Sara Barriuso Dynamic Chat implementierte, zeichnete sie sich durch die nahtlose Integration mit Marketo Engage und den [vordefinierten Aktivitäts-Trigger &#x200B;](https://experienceleague.adobe.com/de/docs/marketo/using/product-docs/demand-generation/dynamic-chat/dynamic-chat-activities){target="_blank"} die Marketo Engage-Programme aktivieren und umgekehrt. Sie entwickelte ihre Strategien zur konversativen Interaktion mit drei Zielgruppensegmenten:
+Als Sara Barriuso Dynamic Chat implementierte, zeichnete sie die nahtlose Integration mit Marketo Engage und den [vordefinierten Aktivitäts-Triggern](https://experienceleague.adobe.com/de/docs/marketo/using/product-docs/demand-generation/dynamic-chat/dynamic-chat-activities){target="_blank"}, die Marketo Engage-Programme aktivieren, und umgekehrt. Sie entwickelte ihre Strategien zur konversativen Interaktion mit drei Zielgruppensegmenten:
 
 1. Unbekannte Interessenten: Bieten Sie proaktiv Demo-Aufrufe an, um neue Leads zu generieren.
 2. Bekannte Leads/Kunden: Verlängern Sie die Besuchszeit für das Durchsuchen von Inhalten und bieten Sie Demo-Aufrufe an, um Upsell- und Crosssell-Möglichkeiten zu generieren.
@@ -168,7 +168,7 @@ Sie können Besuchenden der Website ein noch besseres Erlebnis bieten, indem Sie
 3. Falls sie mit „Ja“ antworten, fügen Sie eine Nachrichtenkarte hinzu: „Sie erhalten eine Bestätigungs-E-Mail in Ihrer E-Mail mit den Details zum Ereignis/Webinar“.
 4. Falls sie mit „Nein“ antworten, fügen Sie eine Nachrichtenkarte hinzu: „Bitte füllen Sie das Formular auf der Registrierungsseite aus“.
 5. Erstellen Sie einen Test-Link, klicken Sie auf „Veröffentlichen“ und teilen Sie ihn mit dem Antragsteller.
-6. Fügen Sie in der Registerkarte Zielgruppe hinzu [E-Mail ist nicht leer].
+6. Auf der Registerkarte „Zielgruppe“ ist [E-Mail hinzufügen nicht leer].
 
 >[!TAB Marketo Engage]
 
@@ -200,7 +200,7 @@ Erweitern der Interaktion mit Campaign-Inhalten - Konfiguration:
 
 ## Wie geht es weiter?
 
-* Ordnen Sie Ihren Gesprächsfluss in [Stream Designer](https://experienceleague.adobe.com/de/docs/marketo/using/product-docs/demand-generation/dynamic-chat/automated-chat/stream-designer){target="_blank"} oder einem Flussdiagramm offline zu.
+* Ordnen Sie Ihren Konversationsfluss in [Streamen Sie Designer](https://experienceleague.adobe.com/de/docs/marketo/using/product-docs/demand-generation/dynamic-chat/automated-chat/stream-designer){target="_blank"} oder ein Flussdiagramm offline zu.
 * Erstellen Sie in Dynamic Chat ein standardmäßiges Dialogfeld für alle Fälle.
 * Aktivieren Sie die Konversationen nach der Kampagneninteraktion mithilfe von Automatisierungs-Triggern in Marketo Engage.
 
