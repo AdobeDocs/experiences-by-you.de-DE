@@ -35,7 +35,7 @@ ht-degree: 0%
 
 **WAS:** Es gelten standardisierte Benennungskonventionen sowohl für den Variablennamen selbst, wenn er in der Admin-Benutzeroberfläche von [!DNL Adobe Analytics] (AA) aktiviert ist, als auch für die Werte, die an die Dimension übergeben werden. (d. h. Seitennamen wären „Seitenname (v1)“ als Variablenname, und die übergebenen Seitennamenwerte sollten einheitlich sein und einer bestimmten Struktur/Hierarchie folgen, z. B. „Seitenname|Homepage“ oder „Seitenname|Suche|Suchergebnisse„).
 
-**WARUM:** Namenskonventionen sind eine gute Möglichkeit, alles einheitlich zu halten und die Benutzeroberfläche für Ihre Benutzer*innen leicht verständlich zu gestalten. Wenn Sie diese von Anfang an erstellen und in der Plattform und im Code durchsetzen, wird die Skalierung einfacher.
+**WARUM:** Namenskonventionen sind eine hervorragende Möglichkeit, alles einheitlich zu halten und die Benutzeroberfläche für Ihre Benutzer*innen leicht verständlich zu gestalten. Wenn Sie diese von Anfang an erstellen und in der Plattform und im Code durchsetzen, wird die Skalierung einfacher.
 
 **WIE:** Die Schnittstelle und das Tagging-Dokument sollten sowohl für „Name“ als auch für „Beschreibung“ übereinstimmen. Dies erspart Ihren Benutzern das Aufrufen eines Excel-Dokuments und ermöglicht es ihnen, Ihre Daten direkt in der Schnittstelle zu verstehen. Aus Gründen der Konsistenz wird außerdem empfohlen, alles klein zu schreiben.
 
@@ -50,7 +50,7 @@ Dieses Dokument wurde gemeinsam verfasst von:
 ![Christel Guidon](assets/Christel-Headshot-150.png)
 
 Christel Guidon, Digital [!DNL Analytics] Platform Manager bei NortonLifeLock
-[!DNL Adobe Analytics] Champion
+[!DNL Adobe Analytics]-Champion
 
 ![Rachel Fenwick](assets/Rachel-Fenwick-150.png)
 
