@@ -66,4 +66,4 @@ Adobe Analytics Champion
 
 ## Download
 
-[![Schnellsegmente herunterladen](assets/quick-segments-download-small.jpg)](assets/ Adobe_Analytics_Segments_Vs_Segment_Builder_Reference_Guide.pdf)
+[![Schnellsegmente herunterladen](assets/quick-segments-download-small.jpg)] (assets/ Adobe_Analytics_Segments_Vs_Segment_Builder_Reference_Guide.pdf)
